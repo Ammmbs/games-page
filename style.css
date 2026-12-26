@@ -1,3 +1,4 @@
+
 :root {
   --ink: #244d82;
   --paper: #f8f4e9;
@@ -10,7 +11,7 @@
 
 body {
   margin: 0;
-  padding: 25px 28px;
+  padding: 35px 28px;
   background: var(--paper);
   color: var(--ink);
   font-family: Georgia, serif;
@@ -18,7 +19,7 @@ body {
 
 .welcome {
   max-width: 1100px;
-  margin: 0 auto 16px;
+  margin: 0 auto 20px;
   padding-left: 0;
 }
 
@@ -36,19 +37,20 @@ body {
 .layout {
   display: grid;
   grid-template-columns: 260px minmax(0, 1fr);
-  gap: 32px;
+  gap: 42px;
   align-items: start;
   width: 100%;
   max-width: 1100px;
   margin: 0 auto;
   position: relative;
+  left: 0;
 }
 
 .games-column {
   position: relative;
   width: 260px;
-  height: 560px;
-  padding: 28px 24px;
+  height: 540px;
+  padding: 36px 24px 28px;
   margin: 0;
   border: 0;
   outline: 0;
@@ -111,7 +113,7 @@ body {
 
 .game-window {
   width: 100%;
-  height: 560px;
+  height: 540px;
   min-height: 0;
   padding: 0;
   margin: 0;
