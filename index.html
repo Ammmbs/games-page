@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games Page</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="welcome">
+    <h1>Hey, let’s go!</h1>
+    <p>Today is a new day. What do you want to do?</p>
+  </header>
+
+  <div class="layout">
+    <aside class="games-column">
+      <svg class="games-squiggle" viewBox="0 0 250 500"
+           preserveAspectRatio="none" aria-hidden="true">
+        <path d="
+          M20 12 C65 5 90 16 126 10 S190 14 222 9
+          C238 24 225 48 232 78 S224 130 232 164
+          S223 220 231 252 S222 310 232 345
+          S225 405 232 438
+          C215 468 184 459 151 467 S83 458 52 468
+          C22 460 17 435 20 405 S13 350 19 320
+          S13 260 19 228 S12 170 19 140
+          S12 85 19 55 C11 34 13 20 20 12Z
+        "/>
+      </svg>
+
+      <h2>Games</h2>
+      <button class="game-button active" data-game="turtle">STF Rescue Clinic</button>
+      <button class="game-button" data-game="game2">Game 2</button>
+      <button class="game-button" data-game="game3">Game 3</button>
+      <button class="game-button" data-game="game4">Game 4</button>
+    </aside>
+
+    <main class="game-window" id="game-window" aria-live="polite">
+      <iframe
+        src="https://ammmbs.github.io/stf-rescue-clinic/"
+        title="STF Rescue Clinic">
+      </iframe>
+    </main>
+  </div>
+</body>
+</html>

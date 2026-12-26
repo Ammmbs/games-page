@@ -1,0 +1,37 @@
+const gameWindow = document.getElementById("game-window");
+const gameButtons = document.querySelectorAll(".game-button");
+
+const games = {
+  turtle: {
+    title: "STF Rescue Clinic",
+    url: "https://ammmbs.github.io/stf-rescue-clinic/"
+  },
+  game2: { title: "Game 2" },
+  game3: { title: "Game 3" },
+  game4: { title: "Game 4" }
+};
+
+function selectGame(button) {
+  gameButtons.forEach((item) => item.classList.remove("active"));
+  button.classList.add("active");
+
+  const game = games[button.dataset.game];
+
+  if (game.url) {
+    gameWindow.innerHTML = `
+      <iframe src="${game.url}" title="${game.title}"></iframe>
+    `;
+    return;
+  }
+
+  gameWindow.innerHTML = `
+    <div class="game-placeholder">
+      <h2>${game.title}</h2>
+      <p>Your next game will go here.</p>
+    </div>
+  `;
+}
+
+gameButtons.forEach((button) => {
+  button.addEventListener("click", () => selectGame(button));
+});
