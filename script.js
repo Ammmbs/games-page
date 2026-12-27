@@ -6,7 +6,10 @@ const games = {
     title: "STF Rescue Clinic",
     url: "https://ammmbs.github.io/stf-rescue-clinic/"
   },
-  game2: { title: "Game 2" },
+  egg-venture: {
+  title: "Sea Turtle Egg Venture",
+  url: "https://ammmbs.github.io/Sea-turtle-egg-venture/"
+},
   game3: { title: "Game 3" },
   game4: { title: "Game 4" }
 };
