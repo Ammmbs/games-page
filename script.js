@@ -7,20 +7,28 @@ const games = {
     title: "STF Rescue Clinic",
     url: "https://ammmbs.github.io/stf-rescue-clinic/"
   },
+
   "egg-venture": {
     title: "Sea Turtle Egg Venture",
     url: "https://ammmbs.github.io/Sea-turtle-egg-venture/"
   },
+
   game3: {
     title: "Game 3"
   },
+
   game4: {
     title: "Game 4"
   }
 };
 
 function selectGame(button) {
-  gameButtons.forEach((item) => item.classList.remove("active"));
+  if (!gameWindow) return;
+
+  gameButtons.forEach((item) => {
+    item.classList.remove("active");
+  });
+
   button.classList.add("active");
 
   const game = games[button.dataset.game];
@@ -29,7 +37,11 @@ function selectGame(button) {
 
   if (game.url) {
     gameWindow.innerHTML = `
-      <iframe src="${game.url}" title="${game.title}"></iframe>
+      <iframe
+        src="${game.url}"
+        title="${game.title}"
+        allowfullscreen>
+      </iframe>
     `;
     return;
   }
@@ -43,5 +55,7 @@ function selectGame(button) {
 }
 
 gameButtons.forEach((button) => {
-  button.addEventListener("click", () => selectGame(button));
+  button.addEventListener("click", () => {
+    selectGame(button);
+  });
 });
