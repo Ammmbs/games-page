@@ -1,3 +1,4 @@
+
 const gameWindow = document.getElementById("game-window");
 const gameButtons = document.querySelectorAll(".game-button");
 
@@ -6,12 +7,16 @@ const games = {
     title: "STF Rescue Clinic",
     url: "https://ammmbs.github.io/stf-rescue-clinic/"
   },
-  egg-venture: {
-  title: "Sea Turtle Egg Venture",
-  url: "https://ammmbs.github.io/Sea-turtle-egg-venture/"
-},
-  game3: { title: "Game 3" },
-  game4: { title: "Game 4" }
+  "egg-venture": {
+    title: "Sea Turtle Egg Venture",
+    url: "https://ammmbs.github.io/Sea-turtle-egg-venture/"
+  },
+  game3: {
+    title: "Game 3"
+  },
+  game4: {
+    title: "Game 4"
+  }
 };
 
 function selectGame(button) {
@@ -19,6 +24,8 @@ function selectGame(button) {
   button.classList.add("active");
 
   const game = games[button.dataset.game];
+
+  if (!game) return;
 
   if (game.url) {
     gameWindow.innerHTML = `
